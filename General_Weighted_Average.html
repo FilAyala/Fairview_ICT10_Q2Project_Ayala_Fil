@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Student Grade Calculator</title>
+</head>
+
+<body>
+
+<style>
+
+    body{
+        background-color: beige;
+        font-family: 'Times New Roman';
+    }
+
+    h1{
+        text-align: center;
+        color: black;
+    }
+
+    .gradesbackground{
+        background-color: bisque;
+        color: black;
+        margin: 20px auto;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-content: center;
+        padding: 50px;
+        width: 700px;
+    }
+
+    .navbar a {
+        color: green;
+        text-align: center;
+        font-size: 20px;
+        margin-top: 10px;
+        margin-right: 25px;
+        margin-left: 5px;;
+        }
+
+    .navbar {
+        background-color: lightblue;
+        padding: 15px;
+        height: 90px;
+        }
+</style>
+
+<br><br><br><br><br><br><br>
+
+<py-config>
+    [[fetch]] 
+    files = ["main.py"]
+</py-config>
+<script type="py" src="main.py"></script>
+
+
+<h1 style="background-color: green;">Student Grade Calculator</h1>
+
+<br><br>
+
+<center><label for="input_Fname">First Name</label></center>
+<center><input type="text" id="input_Fname" placeholder="Enter name" style="width: 700px;"></center>
+
+<br>
+
+<center><label for="input_Lname">Last Name</label></center>
+<center><input type="text" id="input_Lname" placeholder="Enter name" style="width: 700px;"></center>
+
+<br><br>
+
+<div class="gradesbackground">
+    <h1>Input grade for each subject</h1>
+
+    <label for="input1">SCIENCE</label>
+    <input type="text" id="input1" placeholder="Enter grades">
+
+    <br>
+
+    <label for="input2">MATH</label>
+    <input type="text" id="input2" placeholder="Enter grades">
+
+    <br>
+
+    <label for="input3">ENGLISH</label>
+    <input type="text" id="input3" placeholder="Enter grades">
+
+    <br>
+
+    <label for="input4">FILIPINO</label>
+    <input type="text" id="input4" placeholder="Enter grades">
+
+    <br>
+
+    <label for="input5">ICT</label>
+    <input type="text" id="input5" placeholder="Enter grades">
+
+    <br>
+
+    <label for="input6">PE</label>
+    <input type="text" id="input6" placeholder="Enter grades">
+
+    <br><br>
+    
+        <button class="btn btn-primary" type="button" py-click="general_weighted_average" style="color: black;">Press to generate details!</button>
+
+    <br>
+
+        <h2 id="student_info"style="background-color: white; color: black; white-space: pre-line; font-size: 15px;">Student Info:</h2>
+
+        <br>
+
+        <h2 id="summary"style="background-color: white; color: black; white-space: pre-line; font-size: 15px;">Summary of grades</h2>
+
+        <br>
+
+        <h2 id="output"style="background-color: white; color: black; white-space: pre-line; font-size: 15px;">Student Info:</h2>
+</div>
+
+<nav class="navbar navbar-expand-md navbar-light fixed-top">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <h1 style="font-size: 35px; font-family: Times New Roman;">O.B. Montessori information</h1>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="General_Weighted_Average.html">General Weighted Average</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Club_Information.html">Club Information</a>
+                </li>
+            </div>
+    </div>
+</nav> 
+
+</body>
+</html>
